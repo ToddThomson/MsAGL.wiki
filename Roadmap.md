@@ -6,8 +6,9 @@ Welcome to the MsAGL wiki!
 
 The focus will be on changes to the Drawing and GraphControl libraries. Here are the issues/items that are likely to be addressed in the first release/milestone.
 
-Rename GraphControl to GraphCanvas.
-Create 2 additional XAML classes/components to work with GraphCanvas: GraphToolbar and GraphPresenter
+* Rename GraphControl to GraphCanvas.
+* Create 2 additional XAML classes/components to work with GraphCanvas: GraphToolbar and GraphPresenter
+* SimpleApp update for testing all current features of MsAGL
 
 Your issues/ideas...
 
