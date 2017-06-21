@@ -11,7 +11,7 @@ The focus will be on changes to the Drawing and GraphControl libraries. Here are
 * SimpleApp update for testing all current features of MsAGL
 * Changes to support Pointer events throughout all libraries.
 * GraphViewer control
-    * Add pointer handlers for editing nodes and edges
+    * Add pointer event handlers for editing nodes and edges
     * Add page boundaries
     * Add page grid
 
