@@ -6,7 +6,7 @@ Welcome to the MsAGL wiki!
 
 * Reorganize Graph control.
 * Support XAML
-* Data Model support
+* Data Model support for nodes, edges
  
 ## Milestone 1 (In progress)
 
