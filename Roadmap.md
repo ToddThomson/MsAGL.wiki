@@ -2,17 +2,23 @@
 
 Welcome to the MsAGL wiki!
 
-## Milestone 1
+## Milestone Future
+
+* Reorganize Graph control.
+* Support XAML
+* Data Model support
+ 
+## Milestone 1 (In progress)
 
 The focus will be on changes to the Drawing and GraphControl libraries. Here are the issues/items that are likely to be addressed in the first release/milestone.
 
-* Rename GraphControl to GraphCanvas.
-* Create 2 additional XAML classes/components to work with GraphCanvas: GraphToolbar and GraphPresenter
 * SimpleApp update for testing all current features of MsAGL
 * Changes to support Pointer events throughout all libraries.
-* GraphViewer control
+* Graph control
+    * Select, pan, zoom support
+    * drag and drop graph nodes
     * Add pointer event handlers for editing nodes and edges
-    * Add page boundaries
+    * Add document page boundaries
     * Add page grid
 
 Your issues/ideas...
