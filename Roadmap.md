@@ -5,7 +5,6 @@ Welcome to the MsAGL wiki!
 ## Milestone Future
 
 * Reorganize Graph control.
-* Support XAML
 * Data Model support for nodes, edges
  
 ## Milestone 1 (In progress)
@@ -20,6 +19,7 @@ The focus will be on changes to the Drawing and GraphControl libraries. Here are
     * Add pointer event handlers for editing nodes and edges
     * Add document page boundaries
     * Add page grid
+    * Derive from Control to support Xaml
 
 Your issues/ideas...
 
