@@ -7,7 +7,7 @@ Welcome to the MsAGL wiki!
 * Reorganize Graph control.
 * Data Model support for nodes, edges
  
-## Milestone 1 (In progress)
+## Milestone: Release 1.0.0 Beta 1 (In progress)
 
 The focus will be on changes to the Drawing and GraphControl libraries. Here are the issues/items that are likely to be addressed in the first release/milestone.
 
