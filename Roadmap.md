@@ -21,7 +21,7 @@ The focus will be on changes to the Drawing and GraphControl libraries. Here are
     * Derive from Control to support Xaml
 * Data binding support for nodes, edges
 * DrawingObject to derive from Control for Xaml support
-* Merge the Drawing libary into the Graph UI library ( issue #13 )
+* Merge the Drawing libary into the Graph UI library ( #issue 14 )
 
 Your issues/ideas...
 
