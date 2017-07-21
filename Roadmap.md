@@ -1,10 +1,10 @@
 # Roadmap
 
-Welcome to the MsAGL wiki!
+Welcome to the MsAGL for UWP wiki!
 
 ## Milestone Future
 
-* Reorganize Graph control.
+* To be determined...
  
 ## Milestone: Release 1.0.0 Beta 1 (In progress)
 
@@ -21,6 +21,7 @@ The focus will be on changes to the Drawing and GraphControl libraries. Here are
     * Derive from Control to support Xaml
 * Data binding support for nodes, edges
 * DrawingObject to derive from Control for Xaml support
+* Merge the Drawing libary into the Graph UI library ( issue #13 )
 
 Your issues/ideas...
 
